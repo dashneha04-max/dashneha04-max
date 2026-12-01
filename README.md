@@ -6,7 +6,7 @@ Hi there 👋 I'm Neha Dash
 🌱 Currently building small projects and improving my skills
 
 ## 📫 Connect with me
-- LinkedIn: linkedin.com/in/neha-dash-5b2a18391
+- LinkedIn:https://www.linkedin.com/in/neha-dash-144242354
 - GitHub: github.com/dashneha04-max
 
 ✨ Let's learn and grow together!
